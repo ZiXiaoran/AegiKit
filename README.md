@@ -13,4 +13,10 @@ Aegisub sgnB 3.5.6 的辅助小工具：开关管理与版本切换。切换在 
 3. 双击 `AegiKit.exe`，确认「程序路径」指向该目录的 `Aegisub.exe`
 4. 点「切换版本」可在原版与 Mod v1.4.1 之间切换
 
-Release 包内包含：AegiKit、ASSDraw3-CN、Mod v1.4.1 的 `Aegisub.exe`（gz）、原版 `Aegisub.exe`（gz）、`versions\manifest.json`、`automation\autoload\direction_switch.lua`、licenses。
+Release 包内包含：
+
+- AegiKit
+- [ASSDraw3-CN](https://github.com/ZiXiaoran/ASSDraw3-CN)（[Release](https://github.com/ZiXiaoran/ASSDraw3-CN/releases/tag/v3.1.0-cn)）
+- Mod v1.4.1 的 `Aegisub.exe`（gz），源码见 [Aegisub-Mod](https://github.com/ZiXiaoran/Aegisub-Mod)
+- 原版 `Aegisub.exe`（gz）
+- `versions\manifest.json`、`automation\autoload\direction_switch.lua`、licenses
